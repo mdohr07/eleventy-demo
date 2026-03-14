@@ -5,5 +5,6 @@ module.exports = function (eleventyConfig) {
             input: "src", // source files
             output: "public", // output files
         },
+        markdownTemplateEngine: "njk",
     };
 };

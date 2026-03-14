@@ -1,14 +1,21 @@
----
-layout: base.njk
+--- 
+layout: base.njk 
 ---
 
-    <article>
-        <h1>{{ title }}</h1>
-        {% if image %}
-          <img src="{{ image }}" alt="{{ title }}">
-        {% endif %}
+<article>
+  <h1>{{ title }}</h1>
 
-      <section class="post-content">
-        {{ content | safe }}
-      </section>
-    </article>
+  {% if music %}
+    Listening to
+    {{ music.artist }}
+    – <a href="{{ music.url | safe }}" target="_blank" rel="noopener noreferrer">{{ music.title }}</a>
+  {% endif %}
+  <br/>
+  {% if image %}
+    <img src="{{ image }}" alt="{{ title }}">
+  {% endif %}
+
+  <section class="post-content">
+    {{ content | safe }}
+  </section>
+</article>

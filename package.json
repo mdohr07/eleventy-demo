@@ -13,5 +13,8 @@
   "description": "a test project to try 11ty/eleventy.",
   "dependencies": {
     "@11ty/eleventy": "^3.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
   }
 }
